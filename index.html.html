@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Decole seu Perfil 🚀 | Comprar Seguidores</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#071024 0%, #07172a 100%);color:#e6eef8;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px}
+    .container{width:100%;max-width:1100px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    header h1{font-size:20px;margin:0}
+    header p{margin:0;color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .price{font-weight:700;font-size:20px}
+    .title{font-weight:600;margin-bottom:8px}
+    .sold{display:inline-block;background:linear-gradient(90deg,#ffd166,#ff6b6b);padding:6px 10px;border-radius:999px;font-size:12px;color:#071524;margin-bottom:10px}
+    .buy{margin-top:12px;display:flex;gap:8px}
+    button{cursor:pointer;border:0;padding:10px 12px;border-radius:10px;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#8b5cf6);color:#022;box-shadow:0 8px 20px rgba(8,145,178,0.12)}
+    .btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .best{transform:scale(1.03);border:2px solid rgba(255,255,255,0.04)}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    /* modal */
+    .modal-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none;align-items:center;justify-content:center;padding:20px}
+    .modal{width:100%;max-width:520px;background:linear-gradient(180deg,#071226,#081426);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
+    .modal h3{margin:0 0 8px 0}
+    .qr-wrap{display:flex;gap:16px;align-items:center}
+    .qr{width:180px;height:180px;background:var(--glass);display:flex;align-items:center;justify-content:center;border-radius:8px}
+    .details{flex:1}
+    .copy{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;font-size:14px;color:var(--muted);word-break:break-all}
+    .actions{display:flex;gap:8px;margin-top:12px}
+    @media(max-width:560px){.qr-wrap{flex-direction:column}.qr{width:220px;height:220px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Qual desses pacotes mais te agrada pra decolar seu perfil ?? 🤩🚀</h1>
+        <p>Escolha seu pacote, clique em pagar e gere o QR Code PIX.</p>
+      </div>
+      <div style="text-align:right">
+        <div style="font-size:12px;color:var(--muted)">Atendimento via WhatsApp</div>
+        <div style="font-weight:700">+55 99 98494-4337</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- package template repeated -->
+      <div class="card">
+        <div class="title">✅ 200 Seguidores</div>
+        <div class="price">R$ 19,90</div>
+        <div class="buy">
+          <button class="btn-primary" data-amount="19.90" data-pack="200 Seguidores">Pagar</button>
+          <button class="btn-outline" onclick="copiarPix()">Copiar PIX</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="title">✅ 1000 Seguidores</div>
+        <div class="price">R$ 59,90</div>
+        <div class="buy">
+          <button class="btn-primary" data-amount="59.90" data-pack="1000 Seguidores">Pagar</button>
+          <button class="btn-outline" onclick="copiarPix()">Copiar PIX</button>
+        </div>
+      </div>
+
+      <div class="card best">
+        <div class="sold">PACOTE MAIS VENDIDO!</div>
+        <div class="title">✅ 2000 Seguidores</div>
+        <div class="price">R$ 99,90</div>
+        <div class="buy">
+          <button class="btn-primary" data-amount="99.90" data-pack="2000 Seguidores">Pagar</button>
+          <button class="btn-outline" onclick="copiarPix()">Copiar PIX</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="title">✅ 3000 Seguidores</div>
+        <div class="price">R$ 143,90</div>
+        <div class="buy">
+          <button class="btn-primary" data-amount="143.90" data-pack="3000 Seguidores">Pagar</button>
+          <button class="btn-outline" onclick="copiarPix()">Copiar PIX</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="title">✅ 5000 Seguidores</div>
+        <div class="price">R$ 229,90</div>
+        <div class="buy">
+          <button class="btn-primary" data-amount="229.90" data-pack="5000 Seguidores">Pagar</button>
+          <button class="btn-outline" onclick="copiarPix()">Copiar PIX</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="title">✅ 10.000 Seguidores</div>
+        <div class="price">R$ 409,90</div>
+        <div class="buy">
+          <button class="btn-primary" data-amount="409.90" data-pack="10000 Seguidores">Pagar</button>
+          <button class="btn-outline" onclick="copiarPix()">Copiar PIX</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Ao clicar em <strong>Pagar</strong> será gerado um QR Code com a chave PIX <strong>99981700023</strong>. Depois de efetuar o pagamento, clique em <strong>Já paguei</strong> para ser redirecionado ao WhatsApp e enviar o comprovante. Atendimento: +55 99 98494-4337
+    </footer>
+  </div>
+
+  <!-- modal -->
+  <div class="modal-backdrop" id="backdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3 id="modal-title">Pagamento</h3>
+      <div class="qr-wrap">
+        <div class="qr" id="qrcode">QR</div>
+        <div class="details">
+          <div class="copy" id="pix-info"></div>
+          <div class="actions">
+            <button class="btn-primary" id="paid-btn">Já paguei</button>
+            <button class="btn-outline" onclick="closeModal()">Cancelar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QRCode library (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+<script>
+// Corrigido: agora geramos o QR usando toDataURL (compatível com a biblioteca) e
+// temos fallback para toCanvas. Isso resolve o problema de o QR não aparecer.
+const PIX_KEY = '99981700023'; // chave PIX fornecida
+const WHATSAPP = '5599984944337'; // número com código do Brasil (55)
+
+// attach events to all pagar buttons
+document.querySelectorAll('button[data-amount]').forEach(btn => {
+  btn.addEventListener('click', () => openModal(btn.dataset.amount, btn.dataset.pack));
+});
+
+function openModal(amount, pack){
+  document.getElementById('backdrop').style.display='flex';
+  document.getElementById('modal-title').innerText = `Pagamento - ${pack} | R$ ${Number(amount).toFixed(2).replace('.',',')}`;
+
+  // Payload de exemplo (para produção, substitua pelo payload EMV do PIX se desejar compatibilidade total)
+  const payload = `PIX|chave:${PIX_KEY}|valor:${Number(amount).toFixed(2)}|produto:${pack}`;
+
+  const qrcodeEl = document.getElementById('qrcode');
+  qrcodeEl.innerHTML = ''; // limpar QR anterior
+
+  // Preferir toDataURL para gerar um <img> (mais confiável em vários navegadores)
+  if (window.QRCode && typeof QRCode.toDataURL === 'function') {
+    QRCode.toDataURL(payload, { width: 360 })
+      .then(url => {
+        const img = document.createElement('img');
+        img.alt = 'QR Code PIX';
+        img.style.maxWidth = '100%';
+        img.style.height = 'auto';
+        img.src = url;
+        qrcodeEl.appendChild(img);
+      })
+      .catch(err => {
+        console.error('Erro ao gerar QR code (toDataURL):', err);
+        qrcodeEl.innerText = 'Erro ao gerar QR code';
+      });
+  } else {
+    // Fallback: criar um canvas e tentar toCanvas
+    const canvas = document.createElement('canvas');
+    canvas.width = 180;
+    canvas.height = 180;
+    qrcodeEl.appendChild(canvas);
+    if (window.QRCode && typeof QRCode.toCanvas === 'function') {
+      QRCode.toCanvas(canvas, payload, { width: 180 }, function (error) {
+        if(error) {
+          console.error(error);
+          qrcodeEl.innerText = 'Erro ao gerar QR code';
+        }
+      });
+    } else {
+      qrcodeEl.innerText = 'Biblioteca QRCode ausente ou incompatível.';
+    }
+  }
+
+  // preencher info pix
+  const info = `Chave PIX: ${PIX_KEY}
+Valor: R$ ${Number(amount).toFixed(2).replace('.',',')}
+Copie a chave ou utilize o QR Code para pagar.`;
+  document.getElementById('pix-info').innerText = info;
+
+  // configurar botão já paguei -> abrir whatsapp com mensagem pronta
+  const paidBtn = document.getElementById('paid-btn');
+  const message = encodeURIComponent(`Olá, paguei o pacote *${pack}* no valor de R$ ${Number(amount).toFixed(2).replace('.',',')}. Segue meu comprovante:`);
+  paidBtn.onclick = () => {
+    window.open(`https://wa.me/${WHATSAPP}?text=${message}`, '_blank');
+  };
+}
+
+function closeModal(){ document.getElementById('backdrop').style.display='none'; }
+
+function copiarPix(){
+  const text = `Chave PIX: ${PIX_KEY}`;
+  navigator.clipboard?.writeText(text).then(()=>{
+    alert('Chave PIX copiada para a área de transferência.');
+  }).catch(()=>{ prompt('Copie a chave PIX:', text); });
+}
+
+// fechar modal ao clicar fora
+document.getElementById('backdrop').addEventListener('click', (e)=>{ if(e.target.id==='backdrop') closeModal(); });
+</script>
+</body>
+</html>
